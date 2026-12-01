@@ -12,7 +12,8 @@ from sklearn.preprocessing import StandardScaler
 
 import config
 from src.data import load_raw, clean, feature_matrix
-
+import warnings
+warnings.filterwarnings("ignore", category=RuntimeWarning, module="sklearn")
 
 def metrics(y_true, prob, thr=0.5):
     pred = (prob >= thr).astype(int)
