@@ -1,0 +1,43 @@
+{
+  "mode": "sample",
+  "data_file": "data/sample/phiusiil_sample.csv",
+  "rows_raw": 5000,
+  "duplicate_urls": 0,
+  "missing_cells": 0,
+  "rows_clean": 5000,
+  "phishing_rows": 2135,
+  "legitimate_rows": 2865,
+  "seeds": [
+    42
+  ],
+  "splits": [
+    "random",
+    "domain_grouped"
+  ],
+  "threshold": 0.5,
+  "final_test_evaluated": false,
+  "feature_sets": {
+    "all": 50,
+    "no_similarity_index": 49,
+    "no_derived": 45,
+    "url_lexical": 18,
+    "page_content": 27
+  },
+  "hyperparameters": {
+    "rf_trees": 100,
+    "boosted_model": "hist_gradient_boosting",
+    "boosted_trees": 300,
+    "boosted_depth": 6,
+    "boosted_lr": 0.1
+  },
+  "python": "3.9.6",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "packages": {
+    "numpy": "2.0.2",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.6.1",
+    "xgboost": "2.1.4",
+    "matplotlib": "3.9.4"
+  },
+  "runtime_seconds": 8.0
+}
