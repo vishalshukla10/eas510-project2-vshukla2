@@ -1,4 +1,4 @@
-###Leak Aware Phishing URL detection
+Phishing URL detection
 
 Vishal Shukla – EAS 510 – Project 2.
 
