@@ -17,7 +17,7 @@
     "domain_grouped"
   ],
   "threshold": 0.5,
-  "final_test_evaluated": false,
+  "final_test_evaluated": true,
   "feature_sets": {
     "all": 50,
     "no_similarity_index": 49,
@@ -41,5 +41,5 @@
     "xgboost": "2.1.4",
     "matplotlib": "3.9.4"
   },
-  "runtime_seconds": 65.2
+  "runtime_seconds": 66.7
 }
