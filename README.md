@@ -72,7 +72,6 @@ Structure
 main.py
 
 config.py
-
 src/
 
 data/sample/ (includes sample)
