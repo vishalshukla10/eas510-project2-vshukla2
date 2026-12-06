@@ -1,11 +1,3 @@
-"""Feature groups for the ablation study.
-
-The grouping is a judgment call based on the dataset documentation (UCI page and Prasad & Chandra, 2024),
-which says CharContinuationRate, URLTitleMatchScore, URLCharProb and TLDLegitimateProb are derived from
-other features. URLSimilarityIndex is the framework's key similarity feature. Justify or adjust this
-grouping in the report.
-"""
-
 # Counted or computed directly from the URL string.
 URL_LEXICAL = [
     "URLLength", "DomainLength", "IsDomainIP", "TLDLength", "NoOfSubDomain",

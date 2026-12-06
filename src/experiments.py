@@ -1,9 +1,3 @@
-"""Experiment grid: models x feature sets x split strategies x seeds.
-
-For every combination the models are fit on the training part and scored on the validation set
-(and, only with final_test=True, on the held-out test set). Hyperparameters are fixed in config.py;
-nothing is tuned on the test set.
-"""
 import json
 import platform
 import sys
