@@ -10,17 +10,17 @@ Results
 
 Mean F1 (for phishing class) for 3 seeds. Data: all (235,370 URLs). Cells show random and domain splits. Better scores are preferable.
 
-Features	Logistic regression	Random forest	XGBoost
+Features	                       Logistic regression	  Random forest	    XGBoost
 
-all (50)	0.9999 / 0.9999	1.0000 / 1.0000	1.0000 / 0.9999
+all (50)	                        0.9999 / 0.9999	      1.0000 / 1.0000	  1.0000 / 0.9999
 
-minus URLSimilarityIndex (49)	0.9991 / 0.9992	0.9999 / 0.9999	1.0000 / 1.0000
+minus URLSimilarityIndex (49).   	0.9991 / 0.9992    	  0.9999 / 0.9999	  1.0000 / 1.0000
 
-minus derived features (45)	0.9990 / 0.9992	0.9999 / 0.9999	1.0000 / 1.0000
+minus derived features (45)	      0.9990 / 0.9992      	0.9999 / 0.9999	  1.0000 / 1.0000
 
-just URL string features (18)	0.9955 / 0.9956	0.9970 / 0.9968	0.9972 / 0.9971
+just URL string features (18)	    0.9955 / 0.9956	      0.9970 / 0.9968	  0.9972 / 0.9971
 
-just page content features (27)	0.9928 / 0.9928	0.9975 / 0.9968	0.9979 / 0.9974
+just page content features (27)	  0.9928 / 0.9928	      0.9975 / 0.9968	   0.9979 / 0.9974
 
 Performance is not being artificially boosted. In the random split, 7.6% of validation URLs are from the same domain as the training set (0% for the domain split). Scores are affected by at most 0.0007.
 
